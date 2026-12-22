@@ -778,7 +778,7 @@ statement:
             tp5 := $<tnodeVal>5
 
             rpn2 := makeNrpnTokenNode(tp2)
-            rpn4 := $<tnodeVal>4
+            rpn4 := makeNrpnTokenNode(tp4)
             rpn5 := makeNrpnTokenNode(tp5)
 
             requireDeferredStatement(FOR, &@1)
